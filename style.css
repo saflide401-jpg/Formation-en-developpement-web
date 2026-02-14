@@ -1,0 +1,44 @@
+body {
+margin: 0;
+}
+
+.header{
+    background: grey;
+    padding: 20px;
+    height: auto;
+}
+
+.header img {
+width: 100%;
+height: auto;
+}
+
+.header-nav 
+{
+margin: 20px 0;
+
+}
+
+.header-nav {
+padding: 0 10px;
+}
+
+.header-nav a {
+    padding: 0 10px;
+    background: lightgreen;
+}
+
+span {
+    background: lightgreen;
+}
+
+.header-title {
+margin-top: 0;
+}
+.main {
+background: lightgray;
+padding: 20px;
+}
+.footer{
+    background: grey;
+}
